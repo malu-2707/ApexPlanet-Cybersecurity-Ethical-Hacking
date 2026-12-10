@@ -1,36 +1,32 @@
 # CIA Triad
 
-The CIA Triad is a fundamental cybersecurity model consisting of three principles: Confidentiality, Integrity, and Availability.
+## 1. Technical Subject
+CIA Triad – Confidentiality, Integrity, and Availability.
 
-## 1. Confidentiality
-**Definition:** Ensures that sensitive information is accessible only to authorized users.
+## 2. Fundamental Description
+The CIA Triad is a fundamental cybersecurity model that ensures information security through three essential principles: protecting data access, maintaining data accuracy, and ensuring data availability.
 
-**Key Concepts:**
+## 3. Core Principles
+
+**Confidentiality**
 - Authentication – Verifying user identity.
 - Authorization – Controlling access to resources.
-- Encryption – Protecting information from unauthorized access.
-- Access Control – Restricting access based on permissions.
+- Encryption – Protecting sensitive information.
+- Access Control – Restricting unauthorized access.
 
-**Example:** Password protection for online banking accounts.
-
-## 2. Integrity
-**Definition:** Ensures that data remains accurate, complete, and protected from unauthorized modification.
-
-**Key Concepts:**
+**Integrity**
 - Hashing – Verifying data integrity.
-- Digital Signatures – Verifying authenticity and integrity.
-- Checksums – Detecting changes in data.
-- File Permissions – Preventing unauthorized modifications.
+- Digital Signatures – Verifying authenticity.
+- Checksums – Detecting data modifications.
+- File Permissions – Preventing unauthorized changes.
 
-**Example:** Using SHA-256 to verify downloaded files.
-
-## 3. Availability
-**Definition:** Ensures that systems, services, and information remain accessible to authorized users when required.
-
-**Key Concepts:**
+**Availability**
 - Backup – Maintaining copies of important data.
-- Redundancy – Using additional systems to maintain services.
-- Disaster Recovery – Restoring systems after failures.
+- Redundancy – Providing alternative systems.
+- Disaster Recovery – Restoring failed systems.
 - DDoS Protection – Preventing service disruption.
 
-**Example:** Backup servers maintaining website availability.
+## 4. Practical Application
+- Confidentiality: Password-protecting online banking accounts.
+- Integrity: Using SHA-256 to verify downloaded files.
+- Availability: Using backup servers to maintain website access.
